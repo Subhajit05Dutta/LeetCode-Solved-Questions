@@ -308,6 +308,7 @@ Here I post my daily LeetCode Solved solutions
 | [3731-find-missing-elements](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3842-toggle-light-bulbs](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3842-toggle-light-bulbs) |
@@ -465,6 +466,7 @@ Here I post my daily LeetCode Solved solutions
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3731-find-missing-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3842-toggle-light-bulbs](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3934-smallest-unique-subarray) |
 | [3941-password-strength](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3941-password-strength) |
