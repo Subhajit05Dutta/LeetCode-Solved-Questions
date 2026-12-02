@@ -2,13 +2,9 @@ class Solution {
 public:
     vector<int> parent;
 
-    int find(int x) {
-        return parent[x] == x ? x : parent[x] = find(parent[x]);
-    }
+    int find(int x) { return parent[x] == x ? x : parent[x] = find(parent[x]); }
 
-    void unite(int a, int b) {
-        parent[find(a)] = find(b);
-    }
+    void unite(int a, int b) { parent[find(a)] = find(b); }
     string smallestStringWithSwaps(string s, vector<vector<int>>& pairs) {
         int n = s.size();
         parent.resize(n);
@@ -16,7 +12,7 @@ public:
         for (int i = 0; i < n; i++)
             parent[i] = i;
 
-        for (auto &p : pairs)
+        for (auto& p : pairs)
             unite(p[0], p[1]);
 
         unordered_map<int, vector<int>> groups;
@@ -26,7 +22,7 @@ public:
 
         string ans = s;
 
-        for (auto &g : groups) {
+        for (auto& g : groups) {
             vector<int> idx = g.second;
             string chars;
 
@@ -41,6 +37,5 @@ public:
         }
 
         return ans;
-    
     }
 };
