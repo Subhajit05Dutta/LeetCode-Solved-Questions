@@ -141,6 +141,7 @@ Here I post my daily LeetCode Solved solutions
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1389-create-target-array-in-the-given-order) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1395-count-number-of-teams](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1395-count-number-of-teams) |
 | [1406-stone-game-iii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1406-stone-game-iii) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -733,6 +734,7 @@ Here I post my daily LeetCode Solved solutions
 |  |
 | ------- |
 | [0406-queue-reconstruction-by-height](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0406-queue-reconstruction-by-height) |
+| [1395-count-number-of-teams](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1395-count-number-of-teams) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -1519,6 +1521,7 @@ Here I post my daily LeetCode Solved solutions
 | [0940-distinct-subsequences-ii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1140-stone-game-ii) |
 | [1301-number-of-paths-with-max-score](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1301-number-of-paths-with-max-score) |
+| [1395-count-number-of-teams](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1395-count-number-of-teams) |
 | [1406-stone-game-iii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1406-stone-game-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1510-stone-game-iv](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1510-stone-game-iv) |
@@ -1851,6 +1854,7 @@ Here I post my daily LeetCode Solved solutions
 |  |
 | ------- |
 | [0406-queue-reconstruction-by-height](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0406-queue-reconstruction-by-height) |
+| [1395-count-number-of-teams](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1395-count-number-of-teams) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3841-palindromic-path-queries-in-a-tree) |
