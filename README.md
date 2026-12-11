@@ -1005,6 +1005,7 @@ Here I post my daily LeetCode Solved solutions
 | [3931-check-adjacent-digit-differences](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3931-check-adjacent-digit-differences) |
 | [3941-password-strength](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3941-password-strength) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3983-subsequence-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -1187,6 +1188,7 @@ Here I post my daily LeetCode Solved solutions
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3983-subsequence-after-one-replacement) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Binary Search
 |  |
