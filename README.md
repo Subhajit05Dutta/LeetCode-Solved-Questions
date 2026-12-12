@@ -649,6 +649,7 @@ Here I post my daily LeetCode Solved solutions
 | [0070-climbing-stairs](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0189-rotate-array) |
+| [0223-rectangle-area](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0223-rectangle-area) |
 | [0231-power-of-two](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0268-missing-number) |
@@ -1598,6 +1599,7 @@ Here I post my daily LeetCode Solved solutions
 ## Geometry
 |  |
 | ------- |
+| [0223-rectangle-area](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0223-rectangle-area) |
 | [0593-valid-square](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0593-valid-square) |
 | [0836-rectangle-overlap](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0836-rectangle-overlap) |
 | [0973-k-closest-points-to-origin](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0973-k-closest-points-to-origin) |
