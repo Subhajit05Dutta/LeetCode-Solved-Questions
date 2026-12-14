@@ -687,6 +687,7 @@ Here I post my daily LeetCode Solved solutions
 | [1352-product-of-the-last-k-numbers](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1406-stone-game-iii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1406-stone-game-iii) |
+| [1447-simplified-fractions](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1447-simplified-fractions) |
 | [1510-stone-game-iv](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1510-stone-game-iv) |
 | [1512-number-of-good-pairs](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1512-number-of-good-pairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -924,6 +925,7 @@ Here I post my daily LeetCode Solved solutions
 | [1370-increasing-decreasing-string](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1370-increasing-decreasing-string) |
 | [1374-generate-a-string-with-characters-that-have-odd-counts](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1374-generate-a-string-with-characters-that-have-odd-counts) |
 | [1436-destination-city](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1436-destination-city) |
+| [1447-simplified-fractions](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1447-simplified-fractions) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1528-shuffle-string](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1528-shuffle-string) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -1668,6 +1670,7 @@ Here I post my daily LeetCode Solved solutions
 | ------- |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1201-ugly-number-iii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1201-ugly-number-iii) |
+| [1447-simplified-fractions](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1447-simplified-fractions) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2614-prime-in-diagonal](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2614-prime-in-diagonal) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -1852,12 +1855,14 @@ Here I post my daily LeetCode Solved solutions
 | ------- |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1201-ugly-number-iii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1201-ugly-number-iii) |
+| [1447-simplified-fractions](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1447-simplified-fractions) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1201-ugly-number-iii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1201-ugly-number-iii) |
+| [1447-simplified-fractions](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1447-simplified-fractions) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Floyd's Cycle Finding Algorithm
 |  |
