@@ -989,6 +989,7 @@ Here I post my daily LeetCode Solved solutions
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2315-count-asterisks](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2315-count-asterisks) |
 | [2325-decode-the-message](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2325-decode-the-message) |
+| [2375-construct-smallest-number-from-di-string](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2375-construct-smallest-number-from-di-string) |
 | [2399-check-distances-between-same-letters](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2399-check-distances-between-same-letters) |
 | [2409-count-days-spent-together](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2409-count-days-spent-together) |
 | [2418-sort-the-people](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2418-sort-the-people) |
@@ -1361,6 +1362,7 @@ Here I post my daily LeetCode Solved solutions
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2375-construct-smallest-number-from-di-string](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2375-construct-smallest-number-from-di-string) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -1727,6 +1729,7 @@ Here I post my daily LeetCode Solved solutions
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2000-reverse-prefix-of-word](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2000-reverse-prefix-of-word) |
+| [2375-construct-smallest-number-from-di-string](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2375-construct-smallest-number-from-di-string) |
 | [3174-clear-digits](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3174-clear-digits) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -1789,6 +1792,7 @@ Here I post my daily LeetCode Solved solutions
 | [0494-target-sum](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0494-target-sum) |
 | [1096-brace-expansion-ii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1096-brace-expansion-ii) |
 | [1980-find-unique-binary-string](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1980-find-unique-binary-string) |
+| [2375-construct-smallest-number-from-di-string](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2375-construct-smallest-number-from-di-string) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Game Theory
 |  |
