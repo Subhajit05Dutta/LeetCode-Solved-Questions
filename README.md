@@ -99,6 +99,7 @@ Here I post my daily LeetCode Solved solutions
 | [0860-lemonade-change](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0877-stone-game) |
+| [0890-find-and-replace-pattern](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0890-find-and-replace-pattern) |
 | [0896-monotonic-array](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0896-monotonic-array) |
 | [0904-fruit-into-baskets](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0904-fruit-into-baskets) |
 | [0908-smallest-range-i](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0908-smallest-range-i) |
@@ -380,6 +381,7 @@ Here I post my daily LeetCode Solved solutions
 | [0804-unique-morse-code-words](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0804-unique-morse-code-words) |
 | [0819-most-common-word](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0884-uncommon-words-from-two-sentences) |
+| [0890-find-and-replace-pattern](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0890-find-and-replace-pattern) |
 | [0904-fruit-into-baskets](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0904-fruit-into-baskets) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0930-binary-subarrays-with-sum](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0930-binary-subarrays-with-sum) |
@@ -909,6 +911,7 @@ Here I post my daily LeetCode Solved solutions
 | [0844-backspace-string-compare](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0856-score-of-parentheses) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0884-uncommon-words-from-two-sentences) |
+| [0890-find-and-replace-pattern](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0890-find-and-replace-pattern) |
 | [0917-reverse-only-letters](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0917-reverse-only-letters) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0940-distinct-subsequences-ii) |
