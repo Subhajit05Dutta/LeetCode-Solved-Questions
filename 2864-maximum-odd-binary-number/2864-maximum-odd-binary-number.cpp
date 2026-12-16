@@ -14,12 +14,12 @@ public:
             ans += "1";
             c1--;
         }
-        while(c0>0){
-            ans+="0";
+        while (c0 > 0) {
+            ans += "0";
             c0--;
         }
-        if(c1==1){
-            ans+="1";
+        if (c1 == 1) {
+            ans += "1";
             c1--;
         }
         return ans;
