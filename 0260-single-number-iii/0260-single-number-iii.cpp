@@ -1,12 +1,12 @@
 class Solution {
 public:
     vector<int> singleNumber(vector<int>& nums) {
-        unordered_map<int, int> mpp;
-        vector<int> res;
-        for (int x : nums) {
-            mpp[x]++;
+        unordered_map<int, int> mp;
+        for (int i : nums) {
+            mp[i]++;
         }
-        for (auto &it : mpp) {
+        vector<int> res;
+        for (auto& it : mp) {
             if (it.second == 1) {
                 res.push_back(it.first);
             }
