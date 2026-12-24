@@ -669,6 +669,7 @@ Here I post my daily LeetCode Solved solutions
 | [0231-power-of-two](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -2031,4 +2032,8 @@ Here I post my daily LeetCode Solved solutions
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
