@@ -529,6 +529,7 @@ Here I post my daily LeetCode Solved solutions
 | [0543-diameter-of-binary-tree](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0743-network-delay-time) |
 | [0951-flip-equivalent-binary-trees](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0951-flip-equivalent-binary-trees) |
@@ -563,6 +564,7 @@ Here I post my daily LeetCode Solved solutions
 | [0301-remove-invalid-parentheses](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0322-coin-change) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0743-network-delay-time) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0958-check-completeness-of-a-binary-tree) |
@@ -680,6 +682,7 @@ Here I post my daily LeetCode Solved solutions
 | [0593-valid-square](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0593-valid-square) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0633-sum-of-square-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0836-rectangle-overlap](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0877-stone-game) |
@@ -1073,6 +1076,7 @@ Here I post my daily LeetCode Solved solutions
 | [0476-number-complement](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0476-number-complement) |
 | [0477-total-hamming-distance](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0477-total-hamming-distance) |
 | [0645-set-mismatch](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0832-flipping-an-image](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/0832-flipping-an-image) |
 | [1009-complement-of-base-10-integer](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1009-complement-of-base-10-integer) |
