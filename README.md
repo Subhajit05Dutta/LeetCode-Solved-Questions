@@ -292,6 +292,7 @@ Here I post my daily LeetCode Solved solutions
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3242-design-neighbor-sum-service](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3242-design-neighbor-sum-service) |
+| [3248-snake-in-matrix](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3248-snake-in-matrix) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -1043,6 +1044,7 @@ Here I post my daily LeetCode Solved solutions
 | [3120-count-the-number-of-special-characters-i](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3174-clear-digits](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3174-clear-digits) |
+| [3248-snake-in-matrix](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3248-snake-in-matrix) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3330-find-the-original-typed-string-i](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3330-find-the-original-typed-string-i) |
@@ -1362,6 +1364,7 @@ Here I post my daily LeetCode Solved solutions
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3174-clear-digits](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3174-clear-digits) |
 | [3242-design-neighbor-sum-service](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3242-design-neighbor-sum-service) |
+| [3248-snake-in-matrix](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3248-snake-in-matrix) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3360-stone-removal-game](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3498-reverse-degree-of-a-string) |
