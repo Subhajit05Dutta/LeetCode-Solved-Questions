@@ -291,6 +291,7 @@ Here I post my daily LeetCode Solved solutions
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3232-find-if-digit-game-can-be-won) |
+| [3242-design-neighbor-sum-service](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3242-design-neighbor-sum-service) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -484,6 +485,7 @@ Here I post my daily LeetCode Solved solutions
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
+| [3242-design-neighbor-sum-service](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3242-design-neighbor-sum-service) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -623,6 +625,7 @@ Here I post my daily LeetCode Solved solutions
 | [2643-row-with-maximum-ones](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2643-row-with-maximum-ones) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2965-find-missing-and-repeated-values](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2965-find-missing-and-repeated-values) |
+| [3242-design-neighbor-sum-service](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3242-design-neighbor-sum-service) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -1353,6 +1356,7 @@ Here I post my daily LeetCode Solved solutions
 | [2810-faulty-keyboard](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2810-faulty-keyboard) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3174-clear-digits](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3174-clear-digits) |
+| [3242-design-neighbor-sum-service](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3242-design-neighbor-sum-service) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3360-stone-removal-game](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3498-reverse-degree-of-a-string) |
@@ -1932,6 +1936,7 @@ Here I post my daily LeetCode Solved solutions
 | [1352-product-of-the-last-k-numbers](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/1357-apply-discount-every-n-orders) |
 | [2336-smallest-number-in-infinite-set](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/2336-smallest-number-in-infinite-set) |
+| [3242-design-neighbor-sum-service](https://github.com/Subhajit05Dutta/LeetCode-Solved-Questions/tree/master/3242-design-neighbor-sum-service) |
 ## Queue
 |  |
 | ------- |
