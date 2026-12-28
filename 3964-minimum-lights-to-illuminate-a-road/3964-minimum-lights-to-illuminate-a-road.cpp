@@ -12,8 +12,9 @@ public:
                     diff[r + 1] -= 1;
             }
         }
-        for (int i = 1; i < n; i++)
+        for (int i = 1; i < n; i++){
             diff[i] = diff[i] + diff[i - 1];
+            }
         int ans = 0;
         for (int i = 0; i < n; i++) {
             if (lights[i] == 0 && diff[i] == 0) {
