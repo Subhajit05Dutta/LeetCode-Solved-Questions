@@ -4,7 +4,6 @@
 class Solution {
 public:
     int firstBadVersion(int n) {
-
         int l = 0, h = n;
         int ans = 1;
         while (l <= h) {
